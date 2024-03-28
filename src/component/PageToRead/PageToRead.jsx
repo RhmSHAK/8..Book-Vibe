@@ -1,7 +1,8 @@
-import axios from "axios";
+//import axios from "axios";
 import { useEffect } from "react";
 import { useState } from "react";
 import { BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid } from 'recharts';
+import { getDataFromLocal } from "../../Savedata/localStoreage";
 const colors = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', 'red', 'pink'];
 
 
@@ -23,23 +24,23 @@ const PageToRead = () => {
     const [pages,setPage]= useState([]);
 
     useEffect(()=>{
-        // fetch('card_data.json')
-        // .then(res => res.json())
-        // .then(data=> setPage(data))
+        
 
-        axios.get('card_data.json')
-        .then(data=> {
-            const pageData = data.data;
-            const phoneFakeData = pageData.map(page =>{
-                const obj ={
-                    name: page.bookName,
-                    totalPage: page.totalPages
-                }
-                return obj;
-            })
-            console.log(phoneFakeData)
-            setPage(phoneFakeData)
+        const data = getDataFromLocal();
+
+        console.log(data)
+
+        const phoneFakeData = data.map(page=>{
+          const obj ={
+                        name: page.bookName,
+                        totalPage: page.totalPages
+                    }
+                    return obj;
         })
+             
+        setPage(phoneFakeData)
+
+        
     },[])
     return (
         <div className=" mt-16 bg-base-200">
