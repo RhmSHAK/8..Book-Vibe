@@ -1,0 +1,81 @@
+[
+    {
+      "bookId": 1,
+      "image": "https://i.ibb.co/7kNL3Dg/book-1.jpg",
+      "tags": ["fiction", "romance"],
+      "bookName": "The Starless Sea",
+      "author": "Erin Morgenstern",
+      "category": "Fantasy",
+      "rating": 4.5,
+      "review": "The Starless Sea is a mesmerizing tale that draws you into its enchanting world, filled with mystery and romance. A captivating read from start to finish.",
+      "totalPages": 512,
+      "publisher": "Doubleday",
+      "yearOfPublishing": 2019
+    },
+    {
+      "bookId": 2,
+      "image": "https://i.ibb.co/7ndbpTV/book-2.jpg",
+      "tags": ["thriller", "mystery"],
+      "bookName": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "category": "Mystery",
+      "rating": 4.2,
+      "review": "The Silent Patient is a gripping thriller with an unexpected twist that keeps you on the edge of your seat. A must-read for fans of psychological mysteries.",
+      "totalPages": 336,
+      "publisher": "Celadon Books",
+      "yearOfPublishing": 2019
+    },
+    {
+      "bookId": 3,
+      "image": "https://i.ibb.co/WtZgXRv/book-3.jpg",
+      "tags": ["science", "dystopian"],
+      "bookName": "Ready Player One",
+      "author": "Ernest Cline",
+      "category": "Science Fiction",
+      "rating": 4.3,
+      "review": "Ready Player One is a thrilling adventure through a virtual reality world, packed with nostalgia and heart-pounding action. A captivating journey for gamers and sci-fi lovers.",
+      "totalPages": 384,
+      "publisher": "Random House",
+      "yearOfPublishing": 2011
+    },
+    {
+      "bookId": 4,
+      "image": "https://i.ibb.co/2ZdWSWH/book-4.jpg",
+      "tags": ["self-help", "motivation"],
+      "bookName": "The Subtle Art",
+      "author": "Mark Manson",
+      "category": "Self-Help",
+      "rating": 4.1,
+      "review": "The Subtle Art of Not Giving a F*ck offers refreshing insights on living a meaningful life. With blunt honesty, it challenges conventional wisdom and inspires personal growth.",
+      "totalPages": 224,
+      "publisher": "HarperOne",
+      "yearOfPublishing": 2016
+    },
+    {
+      "bookId": 5,
+      "image": "https://i.ibb.co/Y8cqd6y/book-5.jpg",
+      "tags": ["biography", "history"],
+      "bookName": "Becoming",
+      "author": "Michelle Obama",
+      "category": "Biography",
+      "rating": 4.6,
+      "review": "Becoming is an inspiring memoir that provides a profound look into the life of Michelle Obama. Her journey from the South Side of Chicago to the White House is truly remarkable.",
+      "totalPages": 464,
+      "publisher": "Crown Publishing Group",
+      "yearOfPublishing": 2018
+    },
+    {
+      "bookId": 6,
+      "image": "https://i.ibb.co/Rcc2XRc/book-6.jpg",
+      "tags": ["fantasy", "magic"],
+      "bookName": "Harry Potter",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "rating": 4.7,
+      "review": "Harry Potter and the Philosopher's Stone is a magical adventure that transports readers to a world of wonder and excitement. A timeless classic loved by readers of all ages.",
+      "totalPages": 320,
+      "publisher": "Bloomsbury Publishing",
+      "yearOfPublishing": 1997
+    }
+  ]
+  
